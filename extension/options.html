@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Site Restyler</title>
+  <link rel="stylesheet" href="options.css">
+</head>
+<body>
+  <header>
+    <div>
+      <h1>Site Restyler</h1>
+      <p class="sub">Apply your own CSS to the sites you choose. Changes save automatically and apply to open tabs right away.</p>
+    </div>
+    <span id="status" role="status" aria-live="polite"></span>
+  </header>
+
+  <main id="app"></main>
+
+  <input id="importFile" type="file" accept="application/json,.json" hidden>
+  <script type="module" src="options.js"></script>
+</body>
+</html>

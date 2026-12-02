@@ -1,0 +1,23 @@
+{
+  "type": "object",
+  "properties": {
+    "allowUserRules": {
+      "title": "Allow users to create their own rules",
+      "description": "Set to false to apply only the admin rules.",
+      "type": "boolean"
+    },
+    "adminRules": {
+      "title": "Admin default rules",
+      "description": "Rules applied for every user. Shown read-only in the settings page.",
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "name": { "type": "string" },
+          "pattern": { "type": "string" },
+          "css": { "type": "string" }
+        }
+      }
+    }
+  }
+}

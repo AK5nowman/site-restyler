@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "Site Restyler",
+  "version": "1.0.0",
+  "description": "Apply custom CSS to the sites you choose. Rules are editable in the extension's settings page.",
+  "permissions": ["storage", "scripting", "webNavigation", "tabs"],
+  "host_permissions": ["http://*/*", "https://*/*"],
+  "background": { "service_worker": "background.js", "type": "module" },
+  "options_ui": { "page": "options.html", "open_in_tab": true },
+  "action": { "default_title": "Site Restyler settings" },
+  "storage": { "managed_schema": "managed_schema.json" }
+}
